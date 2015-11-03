@@ -1,0 +1,2 @@
+[Website](https://StardustPL.GitHub.IO/) | [Private Org Chat](https://gitter.im/StardustPL) | [Public General Chat](https://gitter.im/StardustPL/Stardust) | [Website-specific Chat](https://gitter.im/StardustPL/StardustPL.GitHub.IO) | [Nova Chat](https://gitter.im/StardustPL/nova)  
+This content is in the [public domain](http://unlicense.org/) and is not eligible for copyright protection.
